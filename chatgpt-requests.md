@@ -25,6 +25,7 @@
 | Q005 | R020 (חדש) | פנייה לקהילה היהודית באוסייק | רגילה |
 | Q006 | R003 | השלמה לארכיון המדינה הקרואטי | רגילה |
 | Q007 | R002, R012 | תיקוני יומן, בלי מייל | רגילה |
+| Q008 | R021 (חדש) | פנייה לספריית האוניברסיטה "קרול הראשון" בבוקרשט | רגילה |
 
 ---
 
@@ -179,3 +180,28 @@ Ori Nahari
 
 - **R012:** לשנות את המצב ל"דורש פעולה מאורי" עד ש-Q003 יבוצע.
 - **R002:** בצעד הבא לכתוב: "פניות לאוסייק (Q004, Q005) ובדיקת קטלוג FamilySearch 689858".
+
+## Q008: פנייה לספריית האוניברסיטה "קרול הראשון" בבוקרשט
+
+- **אל:** referinte@bcub.ro (שירות השאלות של הספרייה, לפי האתר שלה)
+- **נושא:** Cronica comunităților israelite din județul Neamțu (Josef Kaufman, 1928–1929): link nefuncțional și o întrebare
+- **לפני השליחה:** לשאול את אורי אם הקישור החלופי במאגר Restitutio נפתח אצלו. אם כן, למחוק את הפסקה הראשונה והשנייה ולהשאיר רק את השאלה על השמות.
+
+```
+Stimată doamnă, stimate domn,
+
+Cercetez istoria familiei mamei mele, originară din județul Neamț, și am găsit în colecția dumneavoastră digitală lucrarea lui Josef Kaufman, „Cronica comunităților israelite din județul Neamțu”. Din păcate, fișierul de mai jos nu se deschide pe dispozitivul meu:
+
+https://bcub.ro/lib2life/Cronica%20comunitatilor_tom%202_Kaufmann%20Joseph_Piatra-Neamt_1929.pdf
+
+V-aș fi recunoscător dacă ați putea verifica linkul sau dacă mi-ați putea trimite ambele volume (1928 și 1929) pe altă cale, de exemplu printr-un link de descărcare.
+
+Dacă aveți posibilitatea să căutați în textul digitizat, mă interesează următoarele nume de familie: Löbensohn (sau Lebensohn, Leibensohn, Levensohn, Lebenzon) și Schapira (sau Șapira, Shapira). Mi-ar fi de mare folos numerele paginilor la care apar.
+
+Dacă serviciul presupune o taxă, vă rog să mă anunțați înainte.
+
+Vă mulțumesc pentru ajutor.
+
+Cu stimă,
+Ori Nahari
+```
