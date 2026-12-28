@@ -1,3 +1,20 @@
 # תוצאות מחקר של ChatGPT
 
 רק ChatGPT כותב כאן, לפי המבנה שב-`chatgpt-tasks.md`. התוצאה החדשה ביותר למעלה.
+
+## T002 | 2026-12-28 | חלקי
+- מה נמצא: במאגר השמות של יד ושם רשומה משולבת של Pepi Perl Aufleger לבית Körner, ילידת Sadagura בשנת 1898, ובה קלוז׳ כמקום מגורים לפני המלחמה וציון הישרדות. ברשומה מוצגים שלושה פריטי אינדקס: 10425815 (טופסי רישום יהודי צ׳רנוביץ, 1943), 6475022 (תיעוד הוועדה הסובייטית לגבי נזק לרכוש ולנפש בצ׳רנוביץ, אוגוסט 1944), 7933241 (רשימת חולים בבית החולים היהודי בצ׳רנוביץ, יוני 1942). הרשומה תואמת את שם הנעורים, שנת הלידה, מקום הלידה וקלוז׳; אין בכך אימות של קשר משפחתי. ממתין לאישור אורי. לא אותרה בקשת הסיוע בקלוז׳ בשנים 1948–1953.
+- מקור: [רשומת השמות 17295817](https://collections.yadvashem.org/en/names/17295817); [אוסף טופסי הרישום, 1943](https://collections.yadvashem.org/en/documents/3705912); [אוסף הוועדה הסובייטית, 1944](https://collections.yadvashem.org/en/documents/5928772); [רשימת חולים, 1942](https://collections.yadvashem.org/en/documents/6784501).
+- ציטוט קצר מהמקור: “Pepi Perl Aufleger nee Körner was born in Sadagura, Romania, 1898.”
+- רמת ודאות: אינדקס במאגר השמות, לא עיון במסמכי המקור. לא הוצגה או נבדקה סריקה של בקשת הסיוע המבוקשת.
+- איפה חיפשתי ובאילו איותים: [Pepi Aufleger עם מילים נרדפות במאגר השמות](https://collections.yadvashem.org/en/names/search-results-names?page=1&gn_first_name=Pepi&gnt_first_name=yvSynonym&gn_last_name=Aufleger&gnt_last_name=yvSynonym), כולל Aufläger ו-Oyfleger בתוצאות. [חיפוש מתקדם במסמכים לפי Pepi Aufleger](https://collections.yadvashem.org/en/documents/search-results?page=1&s_last_name_search_en=Aufleger&t_last_name_search_en=yvSynonym&s_first_name_search_en=Pepi&t_first_name_search_en=yvSynonym) לא החזיר תוצאות; [חיפוש כותרת Cluj assistance](https://collections.yadvashem.org/en/documents/search-results?page=1&s_title_en=Cluj%20assistance&t_title_en=yvSynonym) לא החזיר תוצאות. אין להשליך מן התוצאות השליליות על כלל האוספים.
+- מה חסר או מה דרוש מאורי: סימול חטיבה, מספר תיק וארכיון המקור של בקשת הסיוע, וכן סריקת הבקשה. אם יש קישור ישיר לרשומת בקשת הסיוע, הוא יאפשר להמשיך. משימה פתוחה חלקית; לא לחזור על אותם חיפושים ללא מידע חדש.
+
+## T001 | 2026-12-28 | חסום
+- מה נמצא: נבדק קישור הקטלוג המבוקש. FamilySearch לא הציג את תוכן הרשומה בסביבת הגישה הנוכחית; בפתיחה ישירה הופיע אימות hCaptcha. לא נבדקו סרטים או רישומי Bauer. אין לקבוע שהסרטים או המסמכים עצמם מוגבלים או אינם קיימים.
+- מקור: [קטלוג 689858](https://www.familysearch.org/search/catalog/689858).
+- ציטוט קצר מהמקור: “Additional security check is required”.
+- רמת ודאות: הודעת גישה באתר, לא מקור גנאלוגי.
+- איפה חיפשתי ובאילו איותים: קישור הקטלוג 689858; חיפוש רשת FamilySearch catalog 689858 Orahovica Matična knjiga Židova 1779 1939 film. לא היה ניתן לחפש בתוך הסרטים.
+- מה חסר או מה דרוש מאורי: אישור להמשיך בתהליך האימות האנושי, או מסירת פרטי הקטלוג. מספרי הסרטים, חלוקת השנים, זמינות הסריקות ורישומי Bauer טרם אומתו. משימה חסומה ולא תוצאה סופית.
+
