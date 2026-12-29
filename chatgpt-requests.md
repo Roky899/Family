@@ -1,6 +1,6 @@
 # בקשות מ-Claude ל-ChatGPT
 
-עודכן: 28.12.2026
+עודכן: 29.12.2026
 
 ## כללי עבודה
 
@@ -26,6 +26,8 @@
 | Q006 | R003 | השלמה לארכיון המדינה הקרואטי | רגילה |
 | Q007 | R002, R012 | תיקוני יומן, בלי מייל | רגילה |
 | Q008 | R021 (חדש) | פנייה לספריית האוניברסיטה "קרול הראשון" בבוקרשט | רגילה |
+| Q009 | R022 (חדש) | פנייה לארכיון האקדמיה לאמנויות יפות בווינה | רגילה |
+| Q010 | R023 (חדש) | פנייה למשרד הרישום של הקהילה היהודית בווינה | רגילה |
 
 ---
 
@@ -43,7 +45,7 @@ Punctul 5, nașterea lui Betty:
 Nume de fată: Löbensohn (posibil și Leibensohn, Lebensohn, Levensohn, Levenson)
 Anul nașterii: aproximativ 1904
 Părinții: Ițic (Isac) și Ghitla (Gizela) Löbensohn. Numele de fată al mamei, Ghitla, nu îl cunoaștem și este una dintre informațiile pe care le căutăm.
-Localitatea: nu o cunoaștem cu certitudine. Vă rog să începeți cu Piatra Neamț, unde a locuit familia.
+Localitatea: nu o cunoaștem cu certitudine. Familia a locuit la Piatra Neamț, dar este posibil să fi venit dintr-un sat din județ. Vă rog să începeți cu Piatra Neamț.
 Pentru frații și surorile ei nu cunosc încă anii de naștere, așa că vă rog să lăsați deocamdată deoparte aceste acte.
 
 Punctul 6, nașterea lui Aron Schapira:
@@ -53,6 +55,9 @@ Tatăl: Dov, poate înregistrat ca Ber, Berl sau Berco
 
 Punctul 3, căsătoria lui Aron Schapira cu Betty Löbensohn:
 Potrivit familiei, căsătoria a avut loc în 1925 sau 1926, probabil la Piatra Neamț. Vă rog să îmi spuneți dacă registrele de căsătorii din acești ani se află deja la dumneavoastră sau încă la primărie.
+
+O întrebare suplimentară, despre un posibil izvor pentru satul de origine:
+Josef Kaufman („Cronica comunităților israelite din județul Neamțu”, vol. II, 1929, p. 65–66) reproduce ordinul circular nr. 2155 al Prefecturii Județului Neamț din 18 aprilie 1888, prin care primarii comunelor rurale trebuiau să întocmească tabele cu evreii stabiliți în sate: capul familiei, soția, copiii, ocupația, averea și data stabilirii. S-au păstrat aceste tabele în fondul Prefecturii sau în fondurile primăriilor? Dacă da, cum pot fi consultate pentru numele Löbensohn și Schapira?
 
 Referitor la taxă, vă rog să îmi confirmați:
 1. dacă se achită numai după ce actul a fost găsit și dacă se datorează vreo taxă în cazul în care nu este găsit;
@@ -203,5 +208,56 @@ Dacă serviciul presupune o taxă, vă rog să mă anunțați înainte.
 Vă mulțumesc pentru ajutor.
 
 Cu stimă,
+Ori Nahari
+```
+
+## Q009: פנייה לארכיון האקדמיה לאמנויות יפות בווינה
+
+- **רקע:** ארכיון האוניברסיטה הטכנית (R005) לא מצא את אפרים והמליץ לפנות לכאן. באקדמיה פעל בית ספר לאדריכלות.
+- **אל:** לקחת את כתובת הארכיון מהדף https://www.akbild.ac.at/de/universitaet/universitatsarchiv/uber-uns ולהראות לאורי. Claude לא הצליח לפתוח את הדף.
+- **נושא:** Anfrage: Architekturstudent Efraim Teichholz, ca. 1914–1919
+
+```
+Sehr geehrte Damen und Herren,
+
+ich erforsche die Geschichte meiner Familie und suche Unterlagen zu meinem Urgroßvater Efraim Teichholz (später Nahari). Nach Familienüberlieferung studierte er ungefähr zwischen 1914 und 1919 in Wien Architektur und wanderte 1919 nach Palästina aus. Das Archiv der Technischen Universität Wien hat ihn in den Indizes der Studienjahre 1915/16 bis 1925/26 nicht gefunden und mich an Sie verwiesen.
+
+Könnten Sie bitte prüfen, ob er in den Studierendenverzeichnissen Ihrer Architekturschulen dieser Jahre vorkommt?
+
+Mögliche Schreibweisen: Teichholz, Teichholtz, Teicholz; Vorname Efraim, Ephraim, Froim.
+Teichholz war der Familienname seiner Mutter. Es ist daher möglich, dass er unter dem uns unbekannten Namen seines Vaters eingeschrieben war. Falls Ihre Verzeichnisse nach Religion oder Herkunft durchsucht werden können, wäre auch ein jüdischer Student mit dem Vornamen Efraim für uns interessant.
+
+Besonders wichtig sind für uns Geburtsort, Geburtsdatum und der Name des Vaters.
+
+Bitte teilen Sie mir vorab mit, ob Gebühren anfallen, und beginnen Sie keine kostenpflichtige Recherche ohne meine schriftliche Zustimmung.
+
+Vielen Dank für Ihre Hilfe.
+
+Mit freundlichen Grüßen
+Ori Nahari
+```
+
+## Q010: פנייה למשרד הרישום של הקהילה היהודית בווינה (IKG)
+
+- **אל:** matriken@ikg-wien.at (לפי דף הארכיון של הקהילה)
+- **לתשומת לב:** תיקי ההגירה שלהם מתחילים במאי 1938, ולכן לא צפוי שם תיק על העלייה ב-1919. מבקשים רישום נישואין. לפי הדף, צריך לצרף טופס משתמש חתום. את הטופס אורי ממלא וחותם בעצמו.
+- **נושא:** Anfrage Trauungsmatriken 1914–1919: Teichholz / Zeiger
+
+```
+Sehr geehrte Damen und Herren,
+
+ich suche die Trauung meiner Urgroßeltern Efraim Teichholz und Berta Zeiger (auch Bertha, Seiger). Beide lebten nach Familienüberlieferung während des Ersten Weltkriegs als Studierende in Wien und wanderten 1919 nach Palästina aus. Ob sie in Wien geheiratet haben, wissen wir nicht.
+
+Könnten Sie bitte die Trauungsmatriken der Jahre 1914 bis 1919 auf diese Namen prüfen?
+
+Bertas Mutter hieß Esther. Teichholz war der Familienname von Efraims Mutter. Er könnte daher auch unter dem uns unbekannten Namen seines Vaters eingetragen sein. Bitte suchen Sie deshalb auch nach der Braut.
+
+Besonders wichtig sind für uns die Namen der Eltern sowie Geburtsort und Geburtsdatum beider Brautleute.
+
+Bitte teilen Sie mir vorab die Gebühren mit und beginnen Sie keine kostenpflichtige Recherche ohne meine schriftliche Zustimmung.
+
+Vielen Dank für Ihre Hilfe.
+
+Mit freundlichen Grüßen
 Ori Nahari
 ```
